@@ -1,0 +1,7 @@
+{
+  "name": "Smart Waste Segregation Assistant (India)",
+  "description": "An AI-powered waste classification tool designed for the Indian context, helping citizens segregate waste into Green, Blue, Black, and Yellow bins as per SWM Rules 2016.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
